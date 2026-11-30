@@ -216,6 +216,15 @@ export const EN: Record<string, string> = {
   '成功 {ok} · 失败 {err}': '{ok} ok · {err} failed',
   '无法加载历史数据': 'Could not load history',
   '暂无数据': 'No data yet',
+  '请求列表': 'Request list',
+  '最近请求（每次调用一条）': 'Recent requests (one row per call)',
+  '时间': 'Time',
+  '类型': 'Type',
+  '来源 IP': 'Client IP',
+  '耗时': 'Latency',
+  '输入/输出': 'In / Out',
+  '结果': 'Outcome',
+  '显示条数': 'Rows',
 
   // Uptime units
   '{n}天 ': '{n}d ',
@@ -239,4 +248,14 @@ export const EN: Record<string, string> = {
 
   // Language switcher
   '语言': 'Language',
+  '每次调用一条 · 点结果查看上下文详情': 'One row per call · click outcome for context details',
+  '最近请求': 'Recent requests',
+  '点击查看上下文详情': 'Click to view context details',
+  '请求详情': 'Request details',
+  '请求消息': 'Request messages',
+  '回复内容': 'Reply content',
+  '思考过程': 'Thinking',
+  '错误信息': 'Error',
+  '无法加载': 'Failed to load',
+  '处理账号': 'Account',
 }

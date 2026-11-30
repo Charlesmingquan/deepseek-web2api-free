@@ -16,6 +16,7 @@ from ip_utils import get_real_client_ip, is_trusted_proxy
 from logger import get_logger
 from stats_history import get_history, start_sampler
 from api_key_store import get_api_key_store
+import request_log
 
 log = get_logger("admin")
 
@@ -323,6 +324,14 @@ async def history(request: Request):
         "interval_secs": h.interval(),
         "points": h.points(),
     }
+
+
+@router.get("/requests")
+async def request_history(request: Request, limit: int = 100):
+    """Most recent per-request records for the dashboard 'request list'."""
+    _check_auth(request)
+    rows = request_log.recent(limit)
+    return {"total": request_log.count(), "rows": rows}
 
 
 @router.get("/env")
